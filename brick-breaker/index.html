@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Neon Brick Breaker</title>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="data:,">
+</head>
+<body>
+    <div class="game-container">
+        <div class="header">
+            <div class="score-board">SCORE: <span id="score">0</span></div>
+            <div class="lives-board">LIVES: <span id="lives">3</span></div>
+        </div>
+        <canvas id="gameCanvas" width="800" height="600"></canvas>
+        
+        <div id="startScreen" class="overlay">
+            <h1>NEON BREAKER</h1>
+            <p>Press <span class="highlight">SPACE</span> to Start</p>
+            <p class="controls-hint">Use ⬅️ ➡️ to move</p>
+        </div>
+
+        <div id="gameOverScreen" class="overlay hidden">
+            <h1 class="red-text">GAME OVER</h1>
+            <p>Final Score: <span id="finalScore">0</span></p>
+            <p>Press <span class="highlight">SPACE</span> to Restart</p>
+        </div>
+
+        <div id="victoryScreen" class="overlay hidden">
+            <h1 class="green-text">YOU WIN!</h1>
+            <p>Amazing! Score: <span id="winScore">0</span></p>
+            <p>Press <span class="highlight">SPACE</span> to Play Again</p>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
